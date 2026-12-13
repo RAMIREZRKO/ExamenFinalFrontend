@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>tecnofix</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <strong>tecnofix</strong>
+        <p>servicio tecnico en popayan</p>
+    </header>
+
+    <!-- menu -->
+    <nav aria-label="menu principal">
+        <a href="index.html" aria-current="page">inicio</a>
+        <a href="servicios.html">servicios</a>
+        <a href="productos.html">productos</a>
+        <a href="nosotros.html">nosotros</a>
+        <a href="contacto.html">contacto</a>
+    </nav>
+
+    <!-- contenido de la pagina -->
+    <main>
+         <h1>contacto</h1>
+
+    <!-- datos del taller -->
+    <section>
+        <h2>datos del taller</h2>
+        <address>
+            <p>tecnofix, popayan, cauca</p>
+            <p>correo de ejemplo: contacto@tecnofix.example</p>
+            <p>direccion y whatsapp por confirmar</p>
+        </address>
+    </section>
+
+    <!-- formulario de solicitud -->
+    <section>
+        <h2>solicitar una revision</h2>
+
+        <form action="mailto:contacto@tecnofix.example" method="post" enctype="text/plain">
+            <label for="nombre">nombre</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="correo">correo</label>
+            <input type="email" id="correo" name="correo" required>
+
+            <label for="celular">celular</label>
+            <input type="tel" id="celular" name="celular" required>
+
+            <label for="servicio">servicio</label>
+            <select id="servicio" name="servicio" required>
+                <option value="">elige una opcion</option>
+                <option value="diagnostico">diagnostico general</option>
+                <option value="mantenimiento">mantenimiento interno</option>
+                <option value="sistema">instalacion de sistema</option>
+                <option value="pantalla">cambio de pantalla</option>
+                <option value="bateria">cambio de bateria</option>
+                <option value="accesorio">pedido de accesorio</option>
+            </select>
+
+            <label for="descripcion">descripcion</label>
+            <textarea id="descripcion" name="descripcion" rows="4" required></textarea>
+
+            <button class="boton" type="submit">enviar</button>
+            <button class="boton" type="reset">limpiar</button>
+        </form>
+    </section>
+    </main>
+
+    <footer>
+        <p>&copy; tecnofix. todos los derechos reservados.</p>
+        <a href="contacto.html">contacto</a>
+    </footer>
+</body>
+</html>
